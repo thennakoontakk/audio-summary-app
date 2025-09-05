@@ -1,20 +1,20 @@
 :root {
-  /* Color Palette */
-  --primary-color: #3a86ff;
-  --primary-dark: #2667cc;
-  --primary-light: #6ea8ff;
+  /* Color Palette - Vibrant Colors */
+  --primary-color: #4361ee;
+  --primary-dark: #3a56d4;
+  --primary-light: #4895ef;
   
-  --secondary-color: #ff006e;
-  --secondary-dark: #c80057;
-  --secondary-light: #ff5a9d;
+  --secondary-color: #f72585;
+  --secondary-dark: #b5179e;
+  --secondary-light: #ff70a6;
   
-  --accent-color: #8338ec;
-  --accent-dark: #6929bd;
-  --accent-light: #a56ef5;
+  --accent-color: #7209b7;
+  --accent-dark: #560bad;
+  --accent-light: #9d4edd;
   
-  --success-color: #38b000;
-  --warning-color: #ffbe0b;
-  --error-color: #d90429;
+  --success-color: #06d6a0;
+  --warning-color: #ffd166;
+  --error-color: #ef476f;
   
   --background-light: #ffffff;
   --background-off-white: #f8f9fa;
